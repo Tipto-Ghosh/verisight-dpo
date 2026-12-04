@@ -1,0 +1,7 @@
+gradio
+torch
+transformers>=4.57.0
+datasets
+accelerate
+pillow
+num2words
